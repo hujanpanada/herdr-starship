@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="70" viewBox="0 0 74 70" shape-rendering="crispEdges">
+  <rect x="1" y="1" width="72" height="68" rx="4" fill="#232938" stroke="#4f5c78" stroke-width="1"/>
+  <rect x="3" y="3" width="68" height="64" fill="#151a26"/>
+  <rect x="5" y="5" width="3" height="3" fill="#5c6a88"/>
+  <rect x="66" y="5" width="3" height="3" fill="#5c6a88"/>
+  <rect x="5" y="62" width="3" height="3" fill="#5c6a88"/>
+  <rect x="66" y="62" width="3" height="3" fill="#5c6a88"/>
+  <circle cx="37" cy="30" r="23" fill="#0b101b" stroke="#53607d" stroke-width="2.5"/>
+  <circle cx="37" cy="30" r="19" fill="#0d1422" stroke="#263147" stroke-width="1"/>
+  <!-- Speedometer arc ticks (0% bottom-left -> 50% top -> 100% bottom-right) -->
+  <rect x="21" y="42" width="3" height="2" fill="#3ee88b"/>
+  <rect x="17" y="35" width="3" height="2" fill="#3ee88b"/>
+  <rect x="17" y="27" width="3" height="2" fill="#39e6f6"/>
+  <rect x="20" y="19" width="3" height="2" fill="#39e6f6"/>
+  <rect x="26" y="13" width="2" height="3" fill="#c96ef5"/>
+  <rect x="36" y="11" width="2" height="4" fill="#f2c14e"/>
+  <rect x="46" y="13" width="2" height="3" fill="#f2c14e"/>
+  <rect x="51" y="19" width="3" height="2" fill="#ff9e3d"/>
+  <rect x="54" y="27" width="3" height="2" fill="#ff5470"/>
+  <rect x="54" y="35" width="3" height="2" fill="#ff5470"/>
+  <rect x="50" y="42" width="3" height="2" fill="#ff5470"/>
+  <!-- Digital readout bay -->
+  <rect x="14" y="53" width="46" height="12" fill="#080c14" stroke="#313c54" stroke-width="1"/>
+</svg>
